@@ -4,12 +4,11 @@ Plain HTML/CSS, no build step, no framework. Fonts are self-hosted (Inter), so n
 
 ## Before you publish
 
-1. **Replace placeholder links.** Search `index.html` for these and swap in your real ones (each appears twice — hero and footer):
-   - `mailto:email@example.com` → your real email
-   - `https://github.com/yourhandle` → your GitHub profile URL
-   - `https://linkedin.com/in/yourhandle` → your LinkedIn profile URL
-2. **Set your real site URL.** Once you know your GitHub Pages URL, replace `https://yourusername.github.io/` in the `<meta property="og:url">` tag near the top of `index.html`. This is what makes link previews (LinkedIn, Slack, Twitter/X) show the right URL when someone pastes your link.
-3. **Résumé is already included** as `resume.pdf` (converted from the PDF you uploaded). If you update your résumé later, just overwrite this file with the same name — the site already links to it from the hero and footer.
+1. **Replace placeholder links** in `index.html`:
+   - `mailto:email@example.com` → your real email (appears twice)
+   - `https://github.com/yourhandle` → your GitHub
+   - `https://linkedin.com/in/yourhandle` → your LinkedIn
+2. **Add your résumé.** Export your final résumé (with real metrics, not the `[X]` placeholders) as a PDF, name it `resume.pdf`, and drop it in this same folder. The site already links to it.
 
 ## Deploy to GitHub Pages (yourname.github.io)
 
@@ -39,6 +38,4 @@ Then open `http://localhost:8000` in your browser.
 - `index.html` — all page content and structure
 - `style.css` — all styling
 - `assets/fonts/` — self-hosted Inter font files (woff2)
-- `assets/og-card.png` — the image shown when your link is pasted into LinkedIn/Slack/X
-- `favicon.svg` — the browser-tab icon (reuses the waveform mark from the hero)
-- `resume.pdf` — your résumé, already included
+- `resume.pdf` — **you need to add this** (see above)
