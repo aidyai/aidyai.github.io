@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Idara Samuel Osu — Machine Learning Engineer</title>
+<meta name="description" content="I build and ship end-to-end AI systems — fine-tuning LLMs, training speech models, and deploying them at production scale for underserved languages.">
+<meta name="theme-color" content="#0e6e5d">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yourusername.github.io/">
+<meta property="og:title" content="Idara Samuel Osu — Machine Learning Engineer">
+<meta property="og:description" content="NLP, speech, and agentic AI. 3+ years shipping LLMs, NMT, TTS/STT, and inference pipelines to production.">
+<meta property="og:image" content="assets/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Idara Samuel Osu — Machine Learning Engineer">
+<meta name="twitter:description" content="NLP, speech, and agentic AI. 3+ years shipping LLMs, NMT, TTS/STT, and inference pipelines to production.">
+<meta name="twitter:image" content="assets/og-card.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ICON SPRITE — one copy, referenced everywhere via <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6M9 9h2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6M7.5 7.75v.01M11.5 16.5v-3.6c0-1.6 1-2.4 2.25-2.4S16 11.3 16 12.9v3.6"/></symbol>
+  <symbol id="i-waveform" viewBox="0 0 24 24"><path d="M3 12h2l1.5-6 3 15 3-18 3 12 2-6h3.5"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 6.6 17 11.3M7 17.4 17 12.7"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 2.5 8 12 13l9.5-5L12 3z"/><path d="m2.5 13.5 9.5 5 9.5-5"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2.5" y="7.5" width="19" height="12" rx="1.5"/><path d="M8 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 1 16 5.5v2M2.5 13h19"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5v-15z"/><path d="M20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5v-15z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5z"/><path d="M8 9h8M8 12h5"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></symbol>
+  <symbol id="i-mic-arrows" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="9" rx="3"/><path d="M6 10a6 6 0 0 0 12 0M12 15.5V19M9.5 19h5"/><path d="m2.5 6 2-2 2 2M2.5 6h3.2M21.5 18l-2 2-2-2M21.5 18h-3.2"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m9 8-4.5 4L9 16M15 8l4.5 4-4.5 4"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4.5A2.5 2.5 0 0 0 6.5 7 2.5 2.5 0 0 0 5 11.5a2.7 2.7 0 0 0 1.3 4.8A2.6 2.6 0 0 0 9 19.5v-15z"/><path d="M15 4.5A2.5 2.5 0 0 1 17.5 7 2.5 2.5 0 0 1 19 11.5a2.7 2.7 0 0 1-1.3 4.8A2.6 2.6 0 0 1 15 19.5v-15z"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-8.97A5.5 5.5 0 0 1 17 8.06 4 4 0 0 1 16.5 18H7z"/></symbol>
+  <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5V18a7.5 2.5 0 0 0 15 0V5.5"/><path d="M4.5 11.75a7.5 2.5 0 0 0 15 0"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M2 9h2M2 15h2M20 9h2M20 15h2M9 2v2M15 2v2M9 20v2M15 20v2"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5-10 4.5-10-4.5z"/><path d="M6 11.7V16c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4.3M20 9.5V15"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+</defs>
+</svg>
+
+<div class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wave" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <h1>Idara Samuel Osu</h1>
+    <p class="role">Machine Learning Engineer — building AI that speaks, listens, and understands language</p>
+    <p class="meta"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>Nigeria · Available remotely · Open to full-time</p>
+    <nav class="hero-links">
+      <a href="resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Résumé</a>
+      <a href="mailto:email@example.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      <a href="https://github.com/yourhandle"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+      <a href="https://linkedin.com/in/yourhandle"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+    </nav>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p>I work across the full stack of AI systems — from collecting and cleaning raw training data, to fine-tuning language and speech models, to squeezing every millisecond out of inference in production.</p>
+    <p>My focus is language: translation, speech synthesis, transcription, and the agentic systems that tie them together. I care most about languages that don't get enough attention from big tech — the diaspora and indigenous languages that most translation tools handle badly, if at all.</p>
+    <p>I started out studying Urban &amp; Regional Planning, which sounds unrelated until you notice the overlap: both fields are about designing systems that serve real people at scale, with limited resources, under real-world constraints. That instinct — build for the people who are actually underserved — is what pulled me into NLP and speech AI.</p>
+    <p>As CTO and ML Engineer at USEM AI, I led a multilingual AI platform from raw data collection through to a production system serving 100+ active users. Alongside that, I've built three products of my own end to end: SautiAI, EchoScript, and a real-time speech-to-speech voice agent for Ibibio — each one designed and run on real production MLOps infrastructure, not a notebook.</p>
+    <p>I'm most useful on teams that need someone who moves fluidly between research and production — who can fine-tune a model <em>and</em> own the pipeline, the deployment, and the monitoring that keeps it alive after launch.</p>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- WHAT I DO -->
+  <section class="section" id="what-i-do">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>What I do</h2>
+
+    <div class="capability">
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-waveform"/></svg>Speech &amp; language modeling</h3>
+      <p>Fine-tuning and instruction-tuning LLMs, training NMT systems on architectures like Meta's NLLB, and building TTS/STT models that sound natural and transcribe accurately — not just benchmark-accurate, but usable-in-production accurate. Shipped models reaching a 4.2/5 MOS for naturalness and 8.5% WER, on par with leading commercial providers.</p>
+    </div>
+    <div class="capability">
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>Inference engineering</h3>
+      <p>Converting trained models into fast, cheap-to-run production systems — TensorRT-LLM for GPU throughput, CTranslate2 for efficient CPU/GPU inference, with KV caching, in-flight batching, and quantization. Cut p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40% on one production system.</p>
+    </div>
+    <div class="capability">
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg>Agentic AI systems</h3>
+      <p>Designing multi-tool agents (LangChain / LangGraph) that interpret what a user actually wants, route to the right tool, and compose responses that are genuinely helpful. One deployed system lifted task-completion to 91% and cut time-to-resolution by 35%.</p>
+    </div>
+    <div class="capability">
+      <h3><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg>MLOps &amp; production deployment</h3>
+      <p>Building the pipelines, registries, and monitoring that turn a trained model into a reliable product: SageMaker Pipelines, Model Registry, Multi-Model Endpoints, Serverless Inference, Model Monitor, and CI/CD that doesn't break at 2am. Took deployment lead time from 5 days to 3 hours and cut production incidents by 60%.</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-briefcase"/></svg>CTO / ML Engineer <span class="org">— USEM AI</span></h3>
+        <span class="dates">2024 – 2026</span>
+      </div>
+      <p>Led end-to-end development of a multilingual AI platform serving diaspora and indigenous language speakers, from raw data collection through production deployment.</p>
+      <ul>
+        <li>Directed collection of a linguistic dataset spanning 4,200 hours of speech and 3.6M tokens of text across 6 languages, cutting data-acquisition cost by 35% versus outsourced vendors and unblocking training 2 months ahead of schedule.</li>
+        <li>Fine-tuned and instruction-tuned an LLM for multilingual task-following; trained an NMT model on Meta's NLLB architecture, improving translation quality by 18% BLEU over baseline and cutting mistranslation-driven support complaints by 42%.</li>
+        <li>Trained production-grade TTS and STT models on NVIDIA H100 GPUs, reaching a 4.2/5 MOS for naturalness and 8.5% WER.</li>
+        <li>Converted TTS/STT models to TensorRT-LLM and NMT/Whisper models to CTranslate2 — KV caching, in-flight batching, quantization — cutting p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40%.</li>
+        <li>Architected a multi-tool agentic system (LangChain/LangGraph) routing intent across translation, TTS, STT, and creative-writing tools, lifting task-completion to 91% and cutting time-to-resolution by 35%.</li>
+        <li>Built a proactive WhatsApp/Telegram notification layer on serverless infrastructure with full CI/CD, cutting deployment lead time from 5 days to 3 hours and production incidents by 60%.</li>
+        <li>Grew the platform to 100+ active users within 4 months of launch, with 22% month-over-month retention and 8,500+ translation/transcription requests served to date.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-book"/></svg>ML Engineer <span class="org">— Demz Analytics (Contract)</span></h3>
+        <span class="dates">2021 – 2022</span>
+      </div>
+      <p>Contributed to an AI-powered storybook platform for children, built on LLMs and NLP systems.</p>
+      <ul>
+        <li>Designed LLM orchestration pipelines with advanced prompt engineering, lifting content-approval rate from 68% to 94% and cutting manual editorial review time by 45%.</li>
+        <li>Integrated NLP systems into the platform backend for dynamic content generation and personalization, increasing average session length by 27% and repeat-usage rate by 33%.</li>
+        <li>Built MongoDB schemas and query logic supporting content management for 25,000+ generated stories, cutting average query latency by 38%.</li>
+        <li>Collaborated cross-functionally with product and engineering, shipping 6 production features in 5 months with zero rollback incidents.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="products">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Products</h2>
+    <p class="section-note">Self-directed builds, shipped on my own initiative — designed and run on real production infrastructure, not a notebook.</p>
+
+    <article class="product">
+      <div class="entry-head">
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-chat"/></svg>SautiAI</h3>
+        <span class="dates">2023 – 2024</span>
+      </div>
+      <p class="tagline">African-language conversation practice, powered by NMT, speech, and an AI tutor</p>
+
+      <p><strong>The problem.</strong> Language-learning tools for major African languages — Yoruba, Hausa, Swahili, Igbo — are scarce or low quality. Most translation apps treat them as an afterthought. I wanted to build something that treats them as a first-class product.</p>
+
+      <p><strong>What I built.</strong> An end-to-end conversation-practice platform where a learner speaks or types, gets accurate translation, receives corrective feedback from an AI tutor agent, and hears the response spoken back in a natural, native-sounding voice.</p>
+
+      <p><strong>How it works.</strong></p>
+      <ul>
+        <li>A LangChain-orchestrated tutor agent handles translation, correction, and pedagogical feedback in one conversational loop — driving 78% of active learners to complete their first full lesson and 45% weekly retention.</li>
+        <li>A SageMaker Multi-Model Endpoint serves all 4 language pairs from shared infrastructure, cutting per-language hosting cost by 55% and enabling new-language launches in 3 days instead of 2 weeks.</li>
+        <li>A SageMaker Pipeline automates preprocessing, fine-tuning, and evaluation (BLEU/MOS/WER), with Model Registry gating promotion — raising average BLEU to 34 and cutting release cycle time from 3 weeks to 4 days.</li>
+        <li>SageMaker Feature Store keeps learner-profile data consistent between live inference and offline evaluation, cutting eval data-prep time by 50%.</li>
+        <li>SageMaker Model Monitor and CloudWatch alerting caught 3 translation-quality drift incidents pre-launch, maintaining 99.6% uptime.</li>
+      </ul>
+      <p class="status">Status: built and live.</p>
+    </article>
+
+    <article class="product">
+      <div class="entry-head">
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-mic"/></svg>EchoScript</h3>
+        <span class="dates">2022 – 2023</span>
+      </div>
+      <p class="tagline">Fast, accurate, timestamped transcription — built on a fully SageMaker-native pipeline</p>
+
+      <p><strong>The problem.</strong> Turning audio or video into a usable, timestamped transcript sounds simple until you need it to run reliably, cheaply, and at scale — not as a script run by hand, but as an actual product.</p>
+
+      <p><strong>What I built.</strong> A transcription pipeline that takes raw audio, transcribes it with high accuracy, and returns a timestamped transcript automatically, every time, with no manual intervention.</p>
+
+      <p><strong>How it works.</strong></p>
+      <ul>
+        <li>Whisper models converted to CTranslate2 for optimized CPU/GPU inference, cutting transcription time per audio-hour from 45 minutes to 8 minutes (82% faster) while holding WER at 6.8%.</li>
+        <li>A four-step SageMaker Pipeline — preprocess, transcribe, evaluate, register — triggers automatically on upload, supporting 850+ hours of audio processed to date.</li>
+        <li>A SageMaker Serverless Inference endpoint serves bursty traffic on demand, cutting idle infrastructure cost by 60% versus always-on hosting.</li>
+        <li>SageMaker Model Monitor baselines and CloudWatch alarms catch input-drift before it affects users, holding customer-reported transcription errors below 2%.</li>
+      </ul>
+      <p class="status">Status: built and live.</p>
+    </article>
+
+    <article class="product">
+      <div class="entry-head">
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-mic-arrows"/></svg>Speech-to-Speech Voice Agent <span class="org">— Ibibio</span></h3>
+        <span class="dates">2024</span>
+      </div>
+      <p class="tagline">A real-time, full-duplex voice agent architecture for one of the least-served languages in speech AI</p>
+
+      <p><strong>The problem.</strong> Real-time speech-to-speech translation — the kind that feels like a natural conversation, not a walkie-talkie exchange — barely exists for major world languages, let alone Ibibio, an indigenous Nigerian language with near-zero commercial speech-AI tooling and 2M+ potential speakers.</p>
+
+      <p><strong>What I designed.</strong> A full-duplex, real-time architecture that listens, translates, and speaks back, with the interruption handling and pacing of an actual conversation rather than a translate-then-wait tool.</p>
+
+      <p><strong>How it works.</strong></p>
+      <ul>
+        <li>Built the pipeline (ASR → LLM translation → TTS) on Pipecat, orchestrating three custom TensorRT-LLM services on Modal GPU infrastructure, targeting end-to-end round-trip latency under 800ms.</li>
+        <li>Designed a streaming-first data flow — chunked ASR, incremental translation events, frame-level audio decoding — so translation starts before the speaker finishes talking.</li>
+        <li>Implemented VAD-driven turn-taking with barge-in support, cutting perceived response lag by an estimated 40% versus a non-streaming baseline in internal testing.</li>
+      </ul>
+      <p class="status">Status: architecture designed; core services implemented.</p>
+    </article>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Skills</h2>
+    <dl class="skills">
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Languages &amp; frameworks</dt><dd>Python, HuggingFace Transformers, PyTorch, LangChain, LangGraph</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-brain"/></svg>ML domains</dt><dd>LLMs, NLP, NMT, TTS, STT, agentic AI systems, instruction tuning, model fine-tuning</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>Inference engineering</dt><dd>TensorRT-LLM, vLLM, SGLang, CTranslate2, KV caching, in-flight batching, quantization</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg>MLOps &amp; cloud</dt><dd>AWS SageMaker (Pipelines, Model Registry, Multi-Model Endpoints, Serverless Inference, Model Monitor, Feature Store), serverless infrastructure, CI/CD, Docker</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg>Data &amp; databases</dt><dd>Large-scale dataset collection, data pipelines, MongoDB</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg>Agentic &amp; tool systems</dt><dd>Function/tool calling, multi-agent orchestration, agent skills</dd></div>
+      <div><dt><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Hardware</dt><dd>NVIDIA H100 GPU training, high-performance compute environments</dd></div>
+    </dl>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <h2><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Education</h2>
+    <p>BSc. City / Urban &amp; Regional Planning — CGPA 4.35 / 5.0</p>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- CONTACT -->
+  <footer class="section contact" id="contact">
+    <h2>Let's build something together</h2>
+    <p>I'm open to full-time Machine Learning Engineer roles, remote-first. If you're working on language, speech, or agentic AI — or you just want to talk about model inference at 2am — reach out.</p>
+    <nav class="hero-links">
+      <a href="mailto:email@example.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      <a href="https://linkedin.com/in/yourhandle"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+      <a href="https://github.com/yourhandle"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+      <a href="resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Résumé</a>
+    </nav>
+    <p class="fine-print">Built with plain HTML and CSS.</p>
+  </footer>
+
+</div>
+</body>
+</html>
