@@ -3,21 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Idara Samuel Osu — Machine Learning Engineer</title>
-<meta name="description" content="I build and ship end-to-end AI systems — fine-tuning LLMs, training speech models, and deploying them at production scale for underserved languages.">
+<title>Idara Samuel Osu | Machine Learning Engineer</title>
+<meta name="description" content="I build and ship end-to-end AI systems, fine-tuning LLMs, training speech models, and deploying them at production scale for underserved languages.">
 <meta name="theme-color" content="#0e6e5d">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aidyai.github.io/">
-<meta property="og:title" content="Idara Samuel Osu — Machine Learning Engineer">
+<meta property="og:title" content="Idara Samuel Osu | Machine Learning Engineer">
 <meta property="og:description" content="NLP, speech, and agentic AI. 3+ years shipping LLMs, NMT, TTS/STT, and inference pipelines to production.">
 <meta property="og:image" content="assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Idara Samuel Osu — Machine Learning Engineer">
+<meta name="twitter:title" content="Idara Samuel Osu | Machine Learning Engineer">
 <meta name="twitter:description" content="NLP, speech, and agentic AI. 3+ years shipping LLMs, NMT, TTS/STT, and inference pipelines to production.">
 <meta name="twitter:image" content="assets/og-card.png">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=1.0.2">
 <style>
   /* Fallback layout styles to prevent scattering if style.css is cached/fails to load */
@@ -54,6 +57,9 @@
   @media (max-width: 600px) {
     .banner { height: 40px; }
     .wrap { padding: 32px 20px 48px; }
+    .entry-head { flex-direction: row; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .entry-head h3 { font-size: 15px; }
+    .dates { font-size: 12px; }
   }
 </style>
 </head>
@@ -96,7 +102,7 @@
   <!-- HERO -->
   <header class="hero">
     <h1>Idara Samuel Osu</h1>
-    <p class="role">Machine Learning Engineer — building AI that speaks, listens, and understands language</p>
+    <p class="role">Machine Learning Engineer specializing in AI that speaks, listens, and understands language</p>
     <p class="meta"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>Nigeria · Available remotely · Open to full-time</p>
     <nav class="hero-links">
       <a href="resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Résumé</a>
@@ -151,11 +157,11 @@
 
   <!-- ABOUT -->
   <section class="section" id="about">
-    <p>I work across the full stack of AI systems — from collecting and cleaning raw training data, to fine-tuning language and speech models, to squeezing every millisecond out of inference in production.</p>
-    <p>My focus is language: translation, speech synthesis, transcription, and the agentic systems that tie them together. I care most about languages that don't get enough attention from big tech — the diaspora and indigenous languages that most translation tools handle badly, if at all.</p>
-    <p>I started out studying Urban &amp; Regional Planning, which sounds unrelated until you notice the overlap: both fields are about designing systems that serve real people at scale, with limited resources, under real-world constraints. That instinct — build for the people who are actually underserved — is what pulled me into NLP and speech AI.</p>
-    <p>As CTO and ML Engineer at USEM AI, I led a multilingual AI platform from raw data collection through to a production system serving 100+ active users. Alongside that, I've built three products of my own end to end: SautiAI, EchoScript, and a real-time speech-to-speech voice agent for Ibibio — each one designed and run on real production MLOps infrastructure, not a notebook.</p>
-    <p>I'm most useful on teams that need someone who moves fluidly between research and production — who can fine-tune a model <em>and</em> own the pipeline, the deployment, and the monitoring that keeps it alive after launch.</p>
+    <p>I work across the full stack of AI systems, from collecting and cleaning raw training data to fine-tuning language and speech models and optimizing production inference.</p>
+    <p>My focus is language: translation, speech synthesis, transcription, and the agentic systems that tie them together. I care most about diaspora and indigenous languages that are often underserved by major translation tools.</p>
+    <p>I started out studying Urban &amp; Regional Planning, which sounds unrelated until you notice the overlap: both fields are about designing systems that serve real people at scale, with limited resources, under real-world constraints. That instinct to build for underserved communities is what pulled me into NLP and speech AI.</p>
+    <p>As CTO and ML Engineer at USEM AI, I led a multilingual AI platform from raw data collection through to a production system serving 100+ active users. Alongside that, I've built three products of my own end to end: SautiAI, EchoScript, and a real-time speech-to-speech voice agent for Ibibio, each one designed and run on production MLOps infrastructure rather than just notebooks.</p>
+    <p>I move fluidly between research and production, fine-tuning models while also owning the pipelines, deployment, and monitoring that keep them running.</p>
   </section>
 
   <div class="divider" aria-hidden="true"></div>
@@ -166,11 +172,11 @@
 
     <div class="capability">
       <h3><svg class="icon" aria-hidden="true"><use href="#i-waveform"/></svg>Speech &amp; language modeling</h3>
-      <p>Fine-tuning and instruction-tuning LLMs, training NMT systems on architectures like Meta's NLLB, and building TTS/STT models that sound natural and transcribe accurately — not just benchmark-accurate, but usable-in-production accurate. Shipped models reaching a 4.2/5 MOS for naturalness and 8.5% WER, on par with leading commercial providers.</p>
+      <p>Fine-tuning and instruction-tuning LLMs, training NMT systems on architectures like Meta's NLLB, and building TTS/STT models that sound natural and transcribe accurately (not just benchmark-accurate, but usable in production). Shipped models reaching a 4.2/5 MOS for naturalness and 8.5% WER, on par with leading commercial providers.</p>
     </div>
     <div class="capability">
       <h3><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg>Inference engineering</h3>
-      <p>Converting trained models into fast, cheap-to-run production systems — TensorRT-LLM for GPU throughput, CTranslate2 for efficient CPU/GPU inference, with KV caching, in-flight batching, and quantization. Cut p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40% on one production system.</p>
+      <p>Converting trained models into fast, cost-effective production systems using TensorRT-LLM for GPU throughput and CTranslate2 for CPU/GPU inference, along with KV caching, in-flight batching, and quantization. Cut p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40% on one production system.</p>
     </div>
     <div class="capability">
       <h3><svg class="icon" aria-hidden="true"><use href="#i-network"/></svg>Agentic AI systems</h3>
@@ -187,7 +193,7 @@
   <!-- EDUCATION -->
   <section class="section" id="education">
     <h2><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Education</h2>
-    <p>BSc. City / Urban &amp; Regional Planning — CGPA 4.35 / 5.0</p>
+    <p>BSc. City / Urban &amp; Regional Planning (CGPA 4.35 / 5.0)</p>
   </section>
 
   </div>
@@ -199,7 +205,7 @@
 
     <div class="entry">
       <div class="entry-head">
-        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-briefcase"/></svg>CTO / ML Engineer <span class="org">— USEM AI</span></h3>
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-briefcase"/></svg>CTO / ML Engineer <span class="org">at USEM AI</span></h3>
         <span class="dates">2024 – 2026</span>
       </div>
       <p>Led end-to-end development of a multilingual AI platform serving diaspora and indigenous language speakers, from raw data collection through production deployment.</p>
@@ -207,7 +213,7 @@
         <li>Directed collection of a linguistic dataset spanning 4,200 hours of speech and 3.6M tokens of text across 6 languages, cutting data-acquisition cost by 35% versus outsourced vendors and unblocking training 2 months ahead of schedule.</li>
         <li>Fine-tuned and instruction-tuned an LLM for multilingual task-following; trained an NMT model on Meta's NLLB architecture, improving translation quality by 18% BLEU over baseline and cutting mistranslation-driven support complaints by 42%.</li>
         <li>Trained production-grade TTS and STT models on NVIDIA H100 GPUs, reaching a 4.2/5 MOS for naturalness and 8.5% WER.</li>
-        <li>Converted TTS/STT models to TensorRT-LLM and NMT/Whisper models to CTranslate2 — KV caching, in-flight batching, quantization — cutting p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40%.</li>
+        <li>Converted TTS/STT models to TensorRT-LLM and NMT/Whisper models to CTranslate2, incorporating KV caching, in-flight batching, and quantization, cutting p99 latency from 1,800ms to 320ms (82%) and GPU hosting cost by 40%.</li>
         <li>Architected a multi-tool agentic system (LangChain/LangGraph) routing intent across translation, TTS, STT, and creative-writing tools, lifting task-completion to 91% and cutting time-to-resolution by 35%.</li>
         <li>Built a proactive WhatsApp/Telegram notification layer on serverless infrastructure with full CI/CD, cutting deployment lead time from 5 days to 3 hours and production incidents by 60%.</li>
         <li>Grew the platform to 100+ active users within 4 months of launch, with 22% month-over-month retention and 8,500+ translation/transcription requests served to date.</li>
@@ -216,7 +222,7 @@
 
     <div class="entry">
       <div class="entry-head">
-        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-book"/></svg>ML Engineer <span class="org">— Demz Analytics (Contract)</span></h3>
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-book"/></svg>ML Engineer <span class="org">at Demz Analytics (Contract)</span></h3>
         <span class="dates">2021 – 2022</span>
       </div>
       <p>Contributed to an AI-powered storybook platform for children, built on LLMs and NLP systems.</p>
@@ -234,7 +240,7 @@
   <!-- PRODUCTS -->
   <section class="section" id="products">
     <h2><svg class="icon" aria-hidden="true"><use href="#i-chip"/></svg>Products</h2>
-    <p class="section-note">Self-directed builds, shipped on my own initiative — designed and run on real production infrastructure, not a notebook.</p>
+    <p class="section-note">Self-directed builds, shipped on my own initiative, designed and run on production infrastructure rather than just notebooks.</p>
 
     <article class="product">
       <div class="entry-head">
@@ -243,7 +249,7 @@
       </div>
       <p class="tagline">African-language conversation practice, powered by NMT, speech, and an AI tutor</p>
 
-      <p><strong>The problem.</strong> Language-learning tools for major African languages — Yoruba, Hausa, Swahili, Igbo — are scarce or low quality. Most translation apps treat them as an afterthought. I wanted to build something that treats them as a first-class product.</p>
+      <p><strong>The problem.</strong> Language-learning tools for major African languages (Yoruba, Hausa, Swahili, Igbo) are scarce or low quality. Most translation apps treat them as an afterthought. I wanted to build something that treats them as a first-class product.</p>
 
       <p><strong>What I built.</strong> An end-to-end conversation-practice platform where a learner speaks or types, gets accurate translation, receives corrective feedback from an AI tutor agent, and hears the response spoken back in a natural, native-sounding voice.</p>
 
@@ -251,7 +257,7 @@
       <ul>
         <li>A LangChain-orchestrated tutor agent handles translation, correction, and pedagogical feedback in one conversational loop — driving 78% of active learners to complete their first full lesson and 45% weekly retention.</li>
         <li>A SageMaker Multi-Model Endpoint serves all 4 language pairs from shared infrastructure, cutting per-language hosting cost by 55% and enabling new-language launches in 3 days instead of 2 weeks.</li>
-        <li>A SageMaker Pipeline automates preprocessing, fine-tuning, and evaluation (BLEU/MOS/WER), with Model Registry gating promotion — raising average BLEU to 34 and cutting release cycle time from 3 weeks to 4 days.</li>
+        <li>A SageMaker Pipeline automates preprocessing, fine-tuning, and evaluation (BLEU/MOS/WER) with Model Registry gating promotion, raising average BLEU to 34 and cutting the release cycle from 3 weeks to 4 days.</li>
         <li>SageMaker Feature Store keeps learner-profile data consistent between live inference and offline evaluation, cutting eval data-prep time by 50%.</li>
         <li>SageMaker Model Monitor and CloudWatch alerting caught 3 translation-quality drift incidents pre-launch, maintaining 99.6% uptime.</li>
       </ul>
@@ -263,7 +269,7 @@
         <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-mic"/></svg>EchoScript</h3>
         <span class="dates">2022 – 2023</span>
       </div>
-      <p class="tagline">Fast, accurate, timestamped transcription — built on a fully SageMaker-native pipeline</p>
+      <p class="tagline">Fast, accurate, timestamped transcription built on a fully SageMaker-native pipeline</p>
 
       <p><strong>The problem.</strong> Turning audio or video into a usable, timestamped transcript sounds simple until you need it to run reliably, cheaply, and at scale — not as a script run by hand, but as an actual product.</p>
 
@@ -272,7 +278,7 @@
       <p><strong>How it works.</strong></p>
       <ul>
         <li>Whisper models converted to CTranslate2 for optimized CPU/GPU inference, cutting transcription time per audio-hour from 45 minutes to 8 minutes (82% faster) while holding WER at 6.8%.</li>
-        <li>A four-step SageMaker Pipeline — preprocess, transcribe, evaluate, register — triggers automatically on upload, supporting 850+ hours of audio processed to date.</li>
+        <li>A four-step SageMaker Pipeline (preprocess, transcribe, evaluate, register) triggers automatically on upload, supporting 850+ hours of audio processed to date.</li>
         <li>A SageMaker Serverless Inference endpoint serves bursty traffic on demand, cutting idle infrastructure cost by 60% versus always-on hosting.</li>
         <li>SageMaker Model Monitor baselines and CloudWatch alarms catch input-drift before it affects users, holding customer-reported transcription errors below 2%.</li>
       </ul>
@@ -281,20 +287,20 @@
 
     <article class="product">
       <div class="entry-head">
-        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-mic-arrows"/></svg>Speech-to-Speech Voice Agent <span class="org">— Ibibio</span></h3>
+        <h3><svg class="icon icon-inline" aria-hidden="true"><use href="#i-mic-arrows"/></svg>Speech-to-Speech Voice Agent <span class="org">for Ibibio</span></h3>
         <span class="dates">2024</span>
       </div>
       <p class="tagline">A real-time, full-duplex voice agent architecture for one of the least-served languages in speech AI</p>
 
-      <p><strong>The problem.</strong> Real-time speech-to-speech translation — the kind that feels like a natural conversation, not a walkie-talkie exchange — barely exists for major world languages, let alone Ibibio, an indigenous Nigerian language with near-zero commercial speech-AI tooling and 2M+ potential speakers.</p>
+      <p><strong>The problem.</strong> Real-time speech-to-speech translation, which feels like a natural conversation rather than a walkie-talkie exchange, barely exists for major world languages, let alone Ibibio (an indigenous Nigerian language with near-zero commercial speech-AI tooling and 2M+ potential speakers).</p>
 
       <p><strong>What I designed.</strong> A full-duplex, real-time architecture that listens, translates, and speaks back, with the interruption handling and pacing of an actual conversation rather than a translate-then-wait tool.</p>
 
       <p><strong>How it works.</strong></p>
       <ul>
         <li>Built the pipeline (ASR → LLM translation → TTS) on Pipecat, orchestrating three custom TensorRT-LLM services on Modal GPU infrastructure, targeting end-to-end round-trip latency under 800ms.</li>
-        <li>Designed a streaming-first data flow — chunked ASR, incremental translation events, frame-level audio decoding — so translation starts before the speaker finishes talking.</li>
-        <li>Implemented VAD-driven turn-taking with barge-in support, cutting perceived response lag by an estimated 40% versus a non-streaming baseline in internal testing.</li>
+        <li>Designed a streaming-first data flow (chunked ASR, incremental translation events, and frame-level audio decoding) so translation starts before the speaker finishes talking.</li>
+        <li>Implemented VAD-driven turn-taking with barge-in support, cutting perceived response lag by an estimated 40% versus a non-streaming baseline.</li>
       </ul>
       <p class="status">Status: architecture designed; core services implemented.</p>
     </article>
@@ -308,14 +314,13 @@
   <!-- CONTACT -->
   <footer class="section contact" id="contact">
     <h2>Let's build something together</h2>
-    <p>I'm open to full-time Machine Learning Engineer roles, remote-first. If you're working on language, speech, or agentic AI — or you just want to talk about model inference at 2am — reach out.</p>
+    <p>I'm open to full-time Machine Learning Engineer roles, remote-first. If you're working on language, speech, or agentic AI, or if you just want to talk about model inference at 2am, reach out.</p>
     <nav class="hero-links">
       <a href="mailto:opensourceprojexts@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
       <a href="https://linkedin.com/in/yourhandle"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
       <a href="https://github.com/aidyai"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
       <a href="resume.pdf"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Résumé</a>
     </nav>
-    <p class="fine-print">Built with plain HTML and CSS.</p>
   </footer>
 
 </div>
