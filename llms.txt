@@ -1,0 +1,33 @@
+# Idara Samuel Osu (aidyosu / aidyai)
+
+> Machine Learning Engineer with 2.5+ years shipping voice AI, low-latency GPU inference (TensorRT-LLM, vLLM), deterministic LLM agents, and cloud MLOps (AWS SageMaker, Modal Labs) from zero to live production. Based in West Africa; open to full-time remote or hybrid ML Engineer roles globally.
+
+## Core Pages
+- [Portfolio Home](https://aidyai.github.io/)
+- [Engineering Blog](https://aidyai.github.io/blog.html)
+- [Contact](https://aidyai.github.io/contact.html)
+- [Resume (PDF)](https://aidyai.github.io/Idara_Samuel_Osu_Resume.pdf)
+- [RSS Feed](https://aidyai.github.io/feed.xml)
+
+## Experience
+- **Head of Machine Learning, USEM AI (Jan 2024 – Jun 2026)**: Built the first bilingual English-Ibibio AI platform from scratch for 10M+ speakers (80h speech corpus, 205k parallel sentence pairs, Whisper ASR 15.33% WER, Orpheus TTS, NLLB +28 BLEU transfer from Igbo, TensorRT-LLM p99 1,800ms -> 320ms, -40% GPU cost, LangGraph routing for 250+ active users).
+- **ML Engineer, Demz Analytics / Storri AI (Contract, Jul 2024 – Nov 2024)**: Chained ~30 GPT functions with deterministic JSON-repair validation and MongoDB content storage for unattended production workflows.
+
+## Open Source & Production Projects
+- [ibibio-tts-engine](https://github.com/aidyai/ibibio-tts-engine): Production bilingual English-Ibibio TTS on H100 with FP8 TensorRT-LLM (0.18s warm first chunk, 0.26x real-time streaming).
+- [nudge-engine](https://github.com/aidyai/nudge-engine) & [Nudge](https://github.com/aidyai/Nudge): Real-time voice agent with deterministic Python-enforced safety rules (40/40 adversarial evals, 83ms p50 TTFT via vLLM on Modal, Pipecat, Langfuse).
+- [SAY-IT](https://github.com/aidyai/SAY-IT): Real-time Efik & Ibibio pronunciation checker (<1s word feedback for up to 300 concurrent learners via TRT-LLM Whisper on Modal).
+- [Lagos Demand Forecasting Engine (LDF-ML-AWS)](https://github.com/aidyai/LDF-ML-AWS): H3 spatial indexing + log-transformed LightGBM on AWS SageMaker (68% error drop: 6.95 -> 2.2 trips/zone/hr).
+- **EchoScript**: Automated SageMaker-native transcription pipeline with Whisper TRT-LLM & 20ms mel batcher (45m -> 8m/hr, 6.8% WER, 850+ hours, Terraform + 6-stage GitHub Actions CI/CD).
+- [modallabs-inference](https://github.com/aidyai/modallabs-inference), [VLM](https://github.com/aidyai/VLM), & [phi3-vision](https://github.com/aidyai/phi3-vision): Serverless GPU OCR & VLM endpoints (MiniMonkey, MiniCPM-Llama3-V-2.5, Phi-3 Vision).
+
+## Engineering Blog Posts
+- [Enforcing deterministic safety rules in production voice agents](https://aidyai.github.io/posts/voice-agent-guardrails.html)
+- [Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100](https://aidyai.github.io/posts/ibibio-tts-streaming.html)
+- [Why target log-transforms matter in spatial demand forecasting](https://aidyai.github.io/posts/spatial-demand-forecasting.html)
+- [Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM](https://aidyai.github.io/posts/whisper-tensorrt-llm.html)
+
+## Contact
+- Email: idaraosusamuel@gmail.com
+- GitHub: https://github.com/aidyai
+- LinkedIn: https://linkedin.com/in/idaraosu

@@ -1,41 +1,20 @@
-# Portfolio site — deployment guide
+# Idara Samuel Osu — Portfolio & Blog
 
-Plain HTML/CSS, no build step, no framework. Fonts are self-hosted (Inter), so nothing depends on an external CDN.
+Minimalist Jekyll-style personal site and blog using Tavus-inspired editorial typography (`Instrument Serif` + self-hosted `Inter` + `DM Mono`), warm paper ground (`#f6f5f1`), brighter 3-zone Bayer-dithered landscape/cloud textures, and full technical SEO.
 
-## Before you publish
+## Structure & SEO Assets
 
-1. **Replace placeholder links** in `index.html`:
-   - `mailto:email@example.com` → your real email (appears twice)
-   - `https://github.com/yourhandle` → your GitHub
-   - `https://linkedin.com/in/yourhandle` → your LinkedIn
-2. **Add your résumé.** Export your final résumé (with real metrics, not the `[X]` placeholders) as a PDF, name it `resume.pdf`, and drop it in this same folder. The site already links to it.
+- `index.html` — Single-column portfolio (`About Me`, `Experience`, `Projects & Open Source`, `What I Build`, `Blog`, `Education`, `Get in Touch`) with JSON-LD `ProfilePage` / `Person` / `SoftwareSourceCode` graph.
+- `blog.html` — Jekyll-style post list linking to standalone articles in `posts/`.
+- `posts/*.html` — Individual standalone blog post pages with `BlogPosting` Schema.org JSON-LD.
+- `contact.html` — Contact and profile links (`ContactPage` Schema.org JSON-LD).
+- `sitemap.xml`, `robots.txt`, `feed.xml`, `llms.txt` — Search-engine sitemap, crawler rules, RSS 2.0 feed, and AI-crawler index.
+- `style.css` — Shared minimalist stylesheet with top, middle, and bottom Bayer-dithered layers (`assets/dither-top.png`, `assets/dither-mid.png`, `assets/dither-bottom.png`).
 
-## Deploy to GitHub Pages (yourname.github.io)
+## Local Preview
 
-1. Create a new GitHub repo named exactly `yourusername.github.io` (replace with your actual GitHub username).
-2. Push these files to the repo root:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/yourusername/yourusername.github.io.git
-   git push -u origin main
-   ```
-3. In the repo settings → **Pages**, set the source to the `main` branch, root folder. (Often this is automatic for a `username.github.io` repo — GitHub serves it directly with no extra config.)
-4. Your site will be live at `https://yourusername.github.io` within a minute or two.
-
-## Local preview before deploying
-
-From this folder, run:
 ```bash
-python3 -m http.server 8000
+python -m http.server 8000
 ```
-Then open `http://localhost:8000` in your browser.
 
-## Files
-
-- `index.html` — all page content and structure
-- `style.css` — all styling
-- `assets/fonts/` — self-hosted Inter font files (woff2)
-- `resume.pdf` — **you need to add this** (see above)
+Then open `http://localhost:8000`.

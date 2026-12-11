@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why target log-transforms matter in spatial demand forecasting — Idara Samuel Osu</title>
+  <meta name="description"
+    content="Handling heavy-tailed Uber H3 zone demand distributions and temporal lag engineering in LightGBM on AWS SageMaker (68% error reduction).">
+  <meta name="keywords"
+    content="spatial demand forecasting, LDF-ML-AWS, Lagos Demand Forecasting, Uber H3, LightGBM, AWS SageMaker, Idara Samuel Osu">
+  <meta name="author" content="Idara Samuel Osu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aidyai.github.io/posts/spatial-demand-forecasting.html">
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+    href="https://aidyai.github.io/feed.xml">
+  <meta property="og:title" content="Why target log-transforms matter in spatial demand forecasting">
+  <meta property="og:description"
+    content="Using H3 hexagonal grids, target log-transforms, and multi-horizon lags in LightGBM on SageMaker to cut error by 68%.">
+  <meta property="og:url" content="https://aidyai.github.io/posts/spatial-demand-forecasting.html">
+  <meta property="og:image" content="https://aidyai.github.io/assets/og-card.png">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-08-31">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Why target log-transforms matter in spatial demand forecasting",
+    "description": "Handling heavy-tailed Uber H3 zone demand distributions and temporal lag engineering in LightGBM on AWS SageMaker.",
+    "datePublished": "2026-08-31",
+    "dateModified": "2026-08-31",
+    "url": "https://aidyai.github.io/posts/spatial-demand-forecasting.html",
+    "keywords": ["Spatial ML", "Uber H3", "LightGBM", "AWS SageMaker", "Demand Forecasting"],
+    "author": { "@type": "Person", "name": "Idara Samuel Osu", "url": "https://aidyai.github.io/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://aidyai.github.io/posts/spatial-demand-forecasting.html" }
+  }
+  </script>
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="site-header">
+      <h1 class="site-title">
+        <a href="../index.html">Idara Samuel Osu</a>
+      </h1>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="https://github.com/aidyai" target="_blank" rel="noopener noreferrer">Github</a> /</li>
+          <li><a href="https://linkedin.com/in/idaraosu" target="_blank" rel="noopener noreferrer">LinkedIn</a> /</li>
+          <li><a href="../Idara_Samuel_Osu_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a> /</li>
+          <li><a href="../blog.html" class="active">Blog</a> /</li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="tavus-rule" aria-hidden="true">
+      <div class="tavus-rule-lines"></div>
+      <span class="tavus-rule-label">■ 2026-04-18 · Spatial ML</span>
+      <div class="tavus-rule-lines"></div>
+    </div>
+
+    <article class="post-article">
+      <header class="post-header">
+        <h2>Why target log-transforms matter in spatial demand forecasting</h2>
+      </header>
+
+      <p>Urban delivery demand is heavily right-skewed. Across uniform 500m H3 hexagonal cells, most zones are quiet
+        most of the time—sitting at a median of 3 trips per zone per hour—while a handful of commercial hotspots absorb
+        over 100 trips per hour.</p>
+
+      <h3>Where the baseline failed</h3>
+      <p>When training a baseline LightGBM regressor directly on raw trip counts, high-demand zones behaved like
+        outliers and the model plateaued early at a test error of 6.95 trips per zone per hour.</p>
+
+      <h3>Two fixes that dropped error by 68%</h3>
+      <ul>
+        <li>Applying a log-transform to the target variable so gradient updates scale proportionally across quiet and
+          high-volume zones.</li>
+        <li>Extending lookback lag features (1h, 2h, 3h, 24h, and 7-day same-hour) alongside rolling averages to capture
+          peak Thursday–Saturday 6pm–10pm surges.</li>
+      </ul>
+
+      <p>Together, these changes allowed the model to keep finding signal across boosting rounds and cut test error from
+        6.95 down to roughly 2.2 real trips per zone per hour—a 68% reduction deployed end-to-end on AWS SageMaker.</p>
+
+      <p><a class="back-link" href="../blog.html">&#8592; All blog posts</a></p>
+    </article>
+
+    <footer class="site-footer">
+      <span><a href="../index.html">&#8592; Home</a></span>
+      <span>Idara Samuel Osu</span>
+    </footer>
+
+  </main>
+</body>
+
+</html>

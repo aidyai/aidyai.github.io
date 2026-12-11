@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM — Idara Samuel Osu</title>
+  <meta name="description"
+    content="Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and dynamic batching across USEM AI and EchoScript.">
+  <meta name="keywords"
+    content="Whisper TensorRT-LLM, CTranslate2, ASR inference latency, EchoScript, SAY-IT, USEM AI, Idara Samuel Osu">
+  <meta name="author" content="Idara Samuel Osu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aidyai.github.io/posts/whisper-tensorrt-llm.html">
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+    href="https://aidyai.github.io/feed.xml">
+  <meta property="og:title" content="Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM">
+  <meta property="og:description"
+    content="Cutting Whisper p99 latency from 1,800ms to 320ms and GPU compute cost by 40% with TensorRT-LLM and CTranslate2.">
+  <meta property="og:url" content="https://aidyai.github.io/posts/whisper-tensorrt-llm.html">
+  <meta property="og:image" content="https://aidyai.github.io/assets/og-card.png">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-06-02">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM",
+    "description": "Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and dynamic 20ms mel-tensor batching.",
+    "datePublished": "2026-06-02",
+    "dateModified": "2026-06-02",
+    "url": "https://aidyai.github.io/posts/whisper-tensorrt-llm.html",
+    "keywords": ["Whisper", "TensorRT-LLM", "CTranslate2", "ASR", "Inference Optimization"],
+    "author": { "@type": "Person", "name": "Idara Samuel Osu", "url": "https://aidyai.github.io/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://aidyai.github.io/posts/whisper-tensorrt-llm.html" }
+  }
+  </script>
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="site-header">
+      <h1 class="site-title">
+        <a href="../index.html">Idara Samuel Osu</a>
+      </h1>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="https://github.com/aidyai" target="_blank" rel="noopener noreferrer">Github</a> /</li>
+          <li><a href="https://linkedin.com/in/idaraosu" target="_blank" rel="noopener noreferrer">LinkedIn</a> /</li>
+          <li><a href="../Idara_Samuel_Osu_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a> /</li>
+          <li><a href="../blog.html" class="active">Blog</a> /</li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="tavus-rule" aria-hidden="true">
+      <div class="tavus-rule-lines"></div>
+      <span class="tavus-rule-label">■ 2026-08-14 · Inference Engineering</span>
+      <div class="tavus-rule-lines"></div>
+    </div>
+
+    <article class="post-article">
+      <header class="post-header">
+        <h2>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM</h2>
+      </header>
+
+      <p>Out-of-the-box PyTorch Whisper inference looks fine in a single-user notebook and collapses as soon as real
+        traffic arrives. Autoregressive decoding is heavily memory-bandwidth bound, and without continuous batching or
+        KV-cache management, tail latency balloons quickly under concurrent requests.</p>
+
+      <h3>What changed in production</h3>
+      <p>While serving bilingual speech APIs at USEM AI—and later building the SageMaker transcription pipeline for
+        EchoScript—we stopped treating audio models differently from language models and moved the stack onto
+        TensorRT-LLM and CTranslate2 with quantisation and paged KV caching.</p>
+
+      <p>In EchoScript, pairing TensorRT-LLM Whisper with a threaded 20ms mel-tensor batcher and a drain thread that
+        resolves futures by request ID kept GPU utilisation high without blocking incoming chunks.</p>
+
+      <h3>Measured impact</h3>
+      <ul>
+        <li>Cut USEM AI p99 inference latency from 1,800ms down to 320ms across 250+ active API users.</li>
+        <li>Reduced GPU compute cost by 40% without sacrificing transcription accuracy.</li>
+        <li>Reduced EchoScript batch processing from 45 minutes to 8 minutes per audio-hour at 6.8% WER across 850+
+          audio hours.</li>
+      </ul>
+
+      <p><a class="back-link" href="../blog.html">&#8592; All blog posts</a></p>
+    </article>
+
+    <footer class="site-footer">
+      <span><a href="../index.html">&#8592; Home</a></span>
+      <span>Idara Samuel Osu</span>
+    </footer>
+
+  </main>
+</body>
+
+</html>

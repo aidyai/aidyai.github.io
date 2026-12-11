@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100 — Idara Samuel Osu</title>
+  <meta name="description"
+    content="How ibibio-tts-engine serves English and Ibibio speech in 0.18s first-chunk latency using Orpheus TTS, LoRA, FP8 TensorRT-LLM, and SNAC.">
+  <meta name="keywords"
+    content="ibibio-tts-engine, Orpheus TTS, FP8 TensorRT-LLM, H100, streaming TTS, SNAC, USEM AI, Idara Samuel Osu">
+  <meta name="author" content="Idara Samuel Osu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://aidyai.github.io/posts/ibibio-tts-streaming.html">
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+    href="https://aidyai.github.io/feed.xml">
+  <meta property="og:title" content="Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100">
+  <meta property="og:description"
+    content="Serving bilingual English-Ibibio speech at 0.18s warm first chunk and 0.26x real-time on H100.">
+  <meta property="og:url" content="https://aidyai.github.io/posts/ibibio-tts-streaming.html">
+  <meta property="og:image" content="https://aidyai.github.io/assets/og-card.png">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-11-18">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+    @font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100",
+    "description": "Training and compiling ibibio-tts-engine with Orpheus TTS, LoRA, FP8 TensorRT-LLM, paged KV cache, and SNAC 8-frame streaming.",
+    "datePublished": "2026-11-18",
+    "dateModified": "2026-11-18",
+    "url": "https://aidyai.github.io/posts/ibibio-tts-streaming.html",
+    "keywords": ["TTS", "TensorRT-LLM", "FP8", "Orpheus TTS", "H100", "Ibibio"],
+    "author": { "@type": "Person", "name": "Idara Samuel Osu", "url": "https://aidyai.github.io/" },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://aidyai.github.io/posts/ibibio-tts-streaming.html" }
+  }
+  </script>
+</head>
+
+<body>
+  <main class="container">
+
+    <header class="site-header">
+      <h1 class="site-title">
+        <a href="../index.html">Idara Samuel Osu</a>
+      </h1>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="https://github.com/aidyai" target="_blank" rel="noopener noreferrer">Github</a> /</li>
+          <li><a href="https://linkedin.com/in/idaraosu" target="_blank" rel="noopener noreferrer">LinkedIn</a> /</li>
+          <li><a href="../Idara_Samuel_Osu_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a> /</li>
+          <li><a href="../blog.html" class="active">Blog</a> /</li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="tavus-rule" aria-hidden="true">
+      <div class="tavus-rule-lines"></div>
+      <span class="tavus-rule-label">■ 2026-11-18 · Speech AI &amp; Inference</span>
+      <div class="tavus-rule-lines"></div>
+    </div>
+
+    <article class="post-article">
+      <header class="post-header">
+        <h2>Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100</h2>
+      </header>
+
+      <p>Ibibio has more than 10 million speakers and virtually no off-the-shelf speech technology. Building the voice
+        layer for USEM AI (<a href="https://github.com/aidyai/ibibio-tts-engine" target="_blank"
+          rel="noopener noreferrer">ibibio-tts-engine</a>) meant training one bilingual English-Ibibio model capable of
+        switching languages mid-sentence—and serving it fast enough for live conversation.</p>
+
+      <h3>Training &amp; compilation pipeline</h3>
+      <p>Starting from ~80 hours of aligned English-Ibibio speech, we fine-tuned Orpheus TTS via LoRA, quantised to FP8,
+        and compiled the model into a TensorRT-LLM engine with paged KV cache and chunked context. On the decoding side,
+        SNAC converts audio tokens into 24 kHz 16-bit mono WAV as soon as the first 8 frames arrive.</p>
+
+      <h3>Benchmarks on NVIDIA H100</h3>
+      <ul>
+        <li><strong>0.18s</strong> warm first-audio chunk across 9 consecutive uncached requests.</li>
+        <li><strong>0.26x real-time</strong> streaming factor (3 to 9.6 seconds of speech generated in 0.9 to 2.5 seconds).</li>
+        <li><strong>2.95 / 5</strong> native-speaker MOS across 5 bilingual voices.</li>
+      </ul>
+
+      <p><a class="back-link" href="../blog.html">&#8592; All blog posts</a></p>
+    </article>
+
+    <footer class="site-footer">
+      <span><a href="../index.html">&#8592; Home</a></span>
+      <span>Idara Samuel Osu</span>
+    </footer>
+
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Idara Samuel Osu — Engineering Blog</title>
+    <description>Technical notes on speech AI, GPU inference engineering (TensorRT-LLM, vLLM), deterministic voice agents, and spatial ML by Idara Samuel Osu.</description>
+    <link>https://aidyai.github.io/</link>
+    <atom:link href="https://aidyai.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <language>en-us</language>
+    <lastBuildDate>Thu, 19 Nov 2026 00:00:00 +0000</lastBuildDate>
+
+    <item>
+      <title>Enforcing deterministic safety rules in production voice agents</title>
+      <description>How nudge-engine uses state-gated tool dispatch, verbatim fact checking, and Langfuse evals on vLLM and Modal to pass 40/40 adversarial scenarios at 83ms TTFT.</description>
+      <link>https://aidyai.github.io/posts/voice-agent-guardrails.html</link>
+      <guid isPermaLink="true">https://aidyai.github.io/posts/voice-agent-guardrails.html</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Agentic Systems</category>
+    </item>
+
+    <item>
+      <title>Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100</title>
+      <description>Training and compiling ibibio-tts-engine with Orpheus TTS, LoRA, FP8 TensorRT-LLM, paged KV cache, and SNAC 8-frame streaming at 0.26x real-time.</description>
+      <link>https://aidyai.github.io/posts/ibibio-tts-streaming.html</link>
+      <guid isPermaLink="true">https://aidyai.github.io/posts/ibibio-tts-streaming.html</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Speech AI</category>
+    </item>
+
+    <item>
+      <title>Why target log-transforms matter in spatial demand forecasting</title>
+      <description>Using Uber H3 hexagonal grids, target log-transforms, and multi-horizon temporal lag features in LightGBM on AWS SageMaker to cut prediction error by 68%.</description>
+      <link>https://aidyai.github.io/posts/spatial-demand-forecasting.html</link>
+      <guid isPermaLink="true">https://aidyai.github.io/posts/spatial-demand-forecasting.html</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Spatial ML</category>
+    </item>
+
+    <item>
+      <title>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM</title>
+      <description>Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and a 20ms mel-tensor batcher across USEM AI and EchoScript.</description>
+      <link>https://aidyai.github.io/posts/whisper-tensorrt-llm.html</link>
+      <guid isPermaLink="true">https://aidyai.github.io/posts/whisper-tensorrt-llm.html</guid>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
+      <category>Inference Engineering</category>
+    </item>
+  </channel>
+</rss>

@@ -1,67 +1,238 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Idara Samuel Osu — Machine Learning Engineer</title>
   <meta name="description"
-    content="ML Engineer with 3+ years building and shipping LLM-powered products in production.">
+    content="Idara Samuel Osu (aidyosu / aidyai): Machine Learning Engineer shipping voice AI, TensorRT-LLM & vLLM GPU inference, safety-enforced voice agents, and AWS SageMaker MLOps.">
+  <meta name="keywords"
+    content="Idara Samuel Osu, aidyosu, aidyai, Machine Learning Engineer, TensorRT-LLM, vLLM, Speech AI, Whisper ASR, Orpheus TTS, Ibibio AI, USEM AI, nudge-engine, Pipecat, AWS SageMaker, Modal Labs, Spatial ML, LightGBM, Lagos Demand Forecasting, EchoScript, Nigeria ML Engineer">
+  <meta name="author" content="Idara Samuel Osu">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://aidyai.github.io/">
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+    href="https://aidyai.github.io/feed.xml">
+  <meta property="og:title" content="Idara Samuel Osu — Machine Learning Engineer">
+  <meta property="og:description"
+    content="Speech AI, TensorRT-LLM & vLLM inference engineering, deterministic voice agents, and cloud MLOps.">
+  <meta property="og:url" content="https://aidyai.github.io/">
+  <meta property="og:site_name" content="Idara Samuel Osu">
+  <meta property="og:image" content="https://aidyai.github.io/assets/og-card.png">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Idara Samuel Osu — Machine Learning Engineer">
+  <meta name="twitter:description"
+    content="2.5+ years shipping speech AI, TensorRT-LLM / vLLM inference, deterministic voice agents, and AWS SageMaker MLOps.">
+  <meta name="twitter:image" content="https://aidyai.github.io/assets/og-card.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://aidyai.github.io/#website",
+        "url": "https://aidyai.github.io/",
+        "name": "Idara Samuel Osu",
+        "description": "Portfolio and engineering blog of Idara Samuel Osu, Machine Learning Engineer.",
+        "publisher": { "@id": "https://aidyai.github.io/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://aidyai.github.io/#profilepage",
+        "url": "https://aidyai.github.io/",
+        "name": "Idara Samuel Osu — Machine Learning Engineer",
+        "mainEntity": { "@id": "https://aidyai.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aidyai.github.io/#person",
+        "name": "Idara Samuel Osu",
+        "alternateName": ["aidyosu", "aidyai"],
+        "url": "https://aidyai.github.io/",
+        "email": "mailto:idaraosusamuel@gmail.com",
+        "jobTitle": "Machine Learning Engineer",
+        "description": "Machine Learning Engineer with 2.5+ years shipping voice AI, low-latency GPU inference (TensorRT-LLM, vLLM), deterministic LLM agents, and cloud MLOps on AWS SageMaker and Modal.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "NG",
+          "addressRegion": "West Africa"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Uyo"
+        },
+        "worksFor": {
+          "@type": "Organization",
+          "name": "USEM AI"
+        },
+        "sameAs": [
+          "https://github.com/aidyai",
+          "https://linkedin.com/in/idaraosu"
+        ],
+        "knowsAbout": [
+          "Machine Learning Engineering",
+          "Speech AI",
+          "Automatic Speech Recognition (Whisper)",
+          "Text-to-Speech (Orpheus TTS, Chatterbox)",
+          "TensorRT-LLM",
+          "vLLM",
+          "SGLang",
+          "CTranslate2",
+          "FP8 Quantization",
+          "Voice Agents",
+          "Pipecat",
+          "LangGraph",
+          "AWS SageMaker",
+          "Modal Labs",
+          "Terraform",
+          "Spatial Demand Forecasting",
+          "LightGBM",
+          "Uber H3",
+          "Low-Resource NLP",
+          "Neural Machine Translation (NLLB)"
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://aidyai.github.io/#projects",
+        "name": "Open Source & Production ML Systems by Idara Samuel Osu",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ibibio-tts-engine",
+              "description": "Production bilingual English-Ibibio TTS on NVIDIA H100 with FP8 TensorRT-LLM, streaming audio in 0.18s warm first chunk at 0.26x real-time.",
+              "codeRepository": "https://github.com/aidyai/ibibio-tts-engine",
+              "programmingLanguage": "Python",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "nudge-engine",
+              "description": "Real-time borrower voice agent with deterministic Python-enforced safety rules (40/40 adversarial evals, 83ms p50 TTFT via vLLM on Modal, Pipecat, Langfuse).",
+              "codeRepository": "https://github.com/aidyai/nudge-engine",
+              "programmingLanguage": "Python",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "SAY-IT",
+              "description": "Real-time Efik and Ibibio pronunciation checker returning word-level feedback in under 1 second for up to 300 concurrent learners via TensorRT-LLM Whisper on Modal.",
+              "codeRepository": "https://github.com/aidyai/SAY-IT",
+              "programmingLanguage": "Python",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Lagos Demand Forecasting Engine (LDF-ML-AWS)",
+              "description": "Spatial-temporal demand forecasting on AWS SageMaker using Uber H3 500m cells and log-transformed LightGBM, cutting prediction error by 68%.",
+              "codeRepository": "https://github.com/aidyai/LDF-ML-AWS",
+              "programmingLanguage": "Python",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "EchoScript",
+              "description": "Automated AWS SageMaker transcription platform using Whisper TensorRT-LLM with paged KV cache, Terraform IaC, and 6-stage GitHub Actions CI/CD (45m to 8m/hr, 6.8% WER, 850+ hrs).",
+              "applicationCategory": "DeveloperApplication",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "modallabs-inference",
+              "description": "Serverless GPU batch OCR and document understanding running MiniMonkey VLM with dynamic dual-resolution tile preprocessing on Modal T4 GPUs.",
+              "codeRepository": "https://github.com/aidyai/modallabs-inference",
+              "programmingLanguage": "Python",
+              "author": { "@id": "https://aidyai.github.io/#person" }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <main class="container">
 
-  <div class="wrap">
+    <header class="site-header">
+      <h1 class="site-title">
+        <a href="index.html">Idara Samuel Osu</a>
+      </h1>
 
-    <!-- HERO -->
-    <header class="hero">
-      <p class="hero-label">Machine Learning Engineer</p>
-      <h1>Idara Samuel Osu</h1>
-      <p class="hero-bio">3+ years building and shipping <span class="hl hl-green">ML systems in production</span> —
-        from <span class="hl hl-blue">model training and fine-tuning</span> to <span class="hl hl-purple">inference
-          optimisation</span>, <span class="hl hl-yellow">MLOps pipelines</span>, and spatial forecasting. Built the
-        first bilingual <span class="hl hl-pink">English-Ibibio AI platform</span> from scratch for a language with 10M+
-        speakers and zero prior digital resources, and shipped a <span class="hl hl-green">demand forecasting
-          engine</span> that predicts delivery zone activity one hour ahead using H3 spatial indexing and LightGBM on
-        AWS SageMaker.</p>
-      <p class="hero-location">Nigeria · Remote or Hybrid · Open to full-time</p>
-      <nav class="hero-links">
-        <a href="IDARA_OSU-_MACHINE_LEARNING_ENGINEER_RESUME.pdf" target="_blank">Résumé</a>
-        <a href="mailto:idaraosusamuel@gmail.com">idaraosusamuel@gmail.com</a>
-        <a href="https://github.com/aidyai" target="_blank">GitHub</a>
-        <a href="https://linkedin.com/in/idaraosu" target="_blank">LinkedIn</a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="https://github.com/aidyai" target="_blank" rel="noopener noreferrer">Github</a> /</li>
+          <li><a href="https://linkedin.com/in/idaraosu" target="_blank" rel="noopener noreferrer">LinkedIn</a> /</li>
+          <li><a href="Idara_Samuel_Osu_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a> /</li>
+          <li><a href="blog.html">Blog</a> /</li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </nav>
     </header>
 
-    <hr class="divider">
+    <div class="tavus-rule" aria-hidden="true">
+      <div class="tavus-rule-lines"></div>
+      <span class="tavus-rule-label">■ Machine Learning Engineer</span>
+      <div class="tavus-rule-lines"></div>
+    </div>
 
-    <!-- WHAT I BUILD -->
+    <!-- ABOUT ME -->
     <section>
-      <h2>What I build</h2>
-      <div class="caps-grid">
-        <div class="cap">
-          <h3>LLM and speech systems</h3>
-          <p>Fine-tuning, instruction tuning, NMT, TTS, ASR. HuggingFace, PyTorch, LangChain, LangGraph.</p>
-        </div>
-        <div class="cap">
-          <h3>Inference engineering</h3>
-          <p>TensorRT-LLM, vLLM, CTranslate2, KV caching, in-flight batching, FP8/INT8 quantisation. p99 latency
-            reduction at production scale.</p>
-        </div>
-        <div class="cap">
-          <h3>MLOps and cloud</h3>
-          <p>AWS SageMaker Pipelines, Model Registry, Model Monitor, Endpoints. Modal Labs, Docker, GitHub Actions
-            CI/CD, Terraform, S3, ECR.</p>
-        </div>
-        <div class="cap">
-          <h3>Agentic pipelines</h3>
-          <p>Multi-agent orchestration, tool calling, schema-constrained routing, compiler-composer architectures.</p>
-        </div>
-      </div>
+      <h2>About Me</h2>
+
+      <p>I’m a Machine Learning Engineer with 2.5+ years shipping voice AI, low-latency GPU inference, safety-enforced
+        LLM agents, and cloud MLOps systems from zero to live production.</p>
+
+      <p>As Head of Machine Learning at USEM AI, I built the first bilingual English-Ibibio AI platform from scratch for
+        a language with 10M+ speakers and zero prior digital datasets—curating 80 hours of aligned speech and 205,000
+        parallel sentence pairs, adapting Meta’s NLLB (+28 BLEU), and serving streaming TTS &amp; ASR on NVIDIA H100s
+        with FP8 TensorRT-LLM (<strong>0.18s</strong> first audio chunk, <strong>320ms</strong> p99 down from 1,800ms,
+        and <strong>40%</strong> lower GPU cost).</p>
+
+      <p>Beyond speech platforms, I build deterministic voice agents with code-enforced safety rules
+        (<a href="https://github.com/aidyai/nudge-engine" target="_blank" rel="noopener noreferrer">nudge-engine</a>,
+        passing 40/40 adversarial evals at 83ms TTFT), unattended multi-step LLM pipelines (Demz Analytics / Storri AI),
+        and spatial forecasting pipelines on AWS SageMaker
+        (<a href="https://github.com/aidyai/LDF-ML-AWS" target="_blank" rel="noopener noreferrer">LDF-ML-AWS</a>,
+        cutting prediction error by 68%).</p>
+
+      <p class="meta-row">West Africa · Remote Globally or Hybrid · Open to full-time ML Engineer roles</p>
     </section>
 
-    <hr class="divider">
+    <hr>
 
     <!-- EXPERIENCE -->
     <section>
@@ -69,38 +240,35 @@
 
       <article class="entry">
         <div class="entry-head">
-          <div>
-            <h3>Head of Machine Learning</h3>
-            <span class="org">USEM AI · Nigeria</span>
-          </div>
-          <span class="dates">Jan 2024 — Jun 2026</span>
+          <h3>Head of Machine Learning</h3>
+          <span class="entry-dates">Jan 2024 — Jun 2026</span>
         </div>
+        <p class="entry-org">USEM AI · Nigeria</p>
         <p>Sole ML lead for the first bilingual English-Ibibio AI platform. Built every layer from scratch: data
           collection, corpus curation, model training, inference optimisation, and production deployment.</p>
         <ul>
-          <li>Collected and curated the first digital corpus for Ibibio: 80 hours of bilingual speech and 205,000
-            parallel sentence pairs. No prior dataset existed for this language.</li>
-          <li>Fine-tuned Whisper (ASR) and Orpheus TTS via LoRA on NVIDIA H100 GPUs. Achieved ASR word error rate of
-            15.33% and TTS naturalness score of 3.14 out of 5.</li>
-          <li>Adapted Meta's NLLB for English-Ibibio translation by transferring from Igbo, a related language. Gained
-            28 BLEU points over the zero-shot baseline.</li>
-          <li>Converted models to TensorRT-LLM and CTranslate2 with quantisation and KV caching. Cut p99 latency from
-            1,800ms to 320ms and GPU cost by 40%.</li>
-          <li>Architected a LangGraph pipeline with schema-constrained intent routing across 4 operations. Serving 250+
-            active users across translation, transcription, and audio generation APIs.</li>
+          <li>Collected and curated the first digital corpus for Ibibio: 80 hours of bilingual speech and 205,000 parallel
+            sentence pairs where no prior dataset existed.</li>
+          <li>Fine-tuned Whisper (ASR) and Orpheus TTS via LoRA on NVIDIA H100 GPUs, achieving 15.33% ASR WER / 5.73%
+            CER, 3.14 / 5 TTS naturalness, and 0.18s warm first-chunk streaming.</li>
+          <li>Adapted Meta’s NLLB for English-Ibibio translation via transfer learning from Igbo, gaining +28 BLEU points
+            over the zero-shot baseline.</li>
+          <li>Converted TTS/ASR to TensorRT-LLM and NMT to CTranslate2 with FP8 quantisation and paged KV caching,
+            cutting p99 latency from 1,800ms to 320ms (82%) and GPU compute cost by 40%.</li>
+          <li>Architected a LangGraph Compiler-Composer-NMT pipeline with schema-constrained intent routing across 4
+            ops, serving 250+ active users, plus supporting systems (agentic Q&amp;A generator, Supabase retry/dead-letter
+            queues, and FP8 Orpheus TTS on Modal with CI/CD).</li>
         </ul>
       </article>
 
       <article class="entry">
         <div class="entry-head">
-          <div>
-            <h3>ML Engineer</h3>
-            <span class="org">Demz Analytics / Storri AI · Contract</span>
-          </div>
-          <span class="dates">Jul 2024 — Nov 2024</span>
+          <h3>ML Engineer</h3>
+          <span class="entry-dates">Jul 2024 — Nov 2024</span>
         </div>
-        <p>Built the LLM orchestration pipeline that converts raw news articles into structured content powering Storri
-          AI's core product.</p>
+        <p class="entry-org">Demz Analytics / Storri AI · Contract</p>
+        <p>Built the LLM orchestration pipeline converting raw news articles into structured content powering Storri AI’s
+          core product.</p>
         <ul>
           <li>Chained approximately 30 GPT functions with output validation and JSON-repair logic, enabling unattended
             production operation without manual editorial correction.</li>
@@ -110,109 +278,276 @@
       </article>
     </section>
 
-    <hr class="divider">
+    <hr>
 
-    <!-- PRODUCTS -->
+    <!-- PROJECTS & OPEN SOURCE -->
     <section>
-      <h2>Products</h2>
-      <p class="section-sub">Self-directed builds shipped on personal initiative — designed and run on real production
-        infrastructure.</p>
+      <h2>Projects &amp; <em>Open Source</em></h2>
 
-      <article class="entry">
-        <div class="entry-head">
+      <div class="module-grid">
+
+        <article class="module">
           <div>
-            <h3>EchoScript</h3>
-            <span class="org">Freelance · Automated Transcription Platform</span>
+            <div class="module-bar lavender">
+              <span class="module-bar-title"><span class="sq"></span> Bilingual Speech · H100</span>
+              <span>TRT-LLM</span>
+            </div>
+            <div class="module-body">
+              <h3>ibibio-tts-engine</h3>
+              <p>Production English-Ibibio TTS streaming 24 kHz audio as it decodes on an NVIDIA H100 with FP8
+                TensorRT-LLM.</p>
+              <ul>
+                <li><strong>0.18s</strong> warm first-audio chunk; <strong>0.26x</strong> real-time streaming factor.</li>
+                <li>LoRA fine-tuned Orpheus TTS + SNAC 8-frame streaming + paged KV cache across 80h of speech.</li>
+                <li>Supports seamless mid-sentence English/Ibibio code-switching across 5 voices.</li>
+              </ul>
+            </div>
           </div>
-          <span class="dates">Jul 2026</span>
-        </div>
-        <p>Automated transcription platform built on a fully SageMaker-native pipeline. Raw audio in, accurate
-          timestamped transcript out, with no manual steps.</p>
-        <ul>
-          <li>Whisper converted to TRT-LLM with paged KV cache. A threaded 20ms batcher collects mel tensors; a drain
-            thread resolves futures by request ID.</li>
-          <li>3-step SageMaker Pipeline: Download, Transcribe, GenerateDocs, with dependency-chained S3 I/O and
-            containerised ScriptProcessors.</li>
-          <li>All infrastructure provisioned as code with Terraform: S3, ECR, IAM, CloudWatch, GitHub OIDC.</li>
-          <li>6-stage GitHub Actions CI/CD: ruff, pytest, Terraform apply, Docker push to 3 ECR images, model upload,
-            pipeline upsert.</li>
-          <li>Transcription time cut from 45 minutes to 8 minutes per audio-hour. Word error rate held at 6.8%. 850+
-            hours processed.</li>
-        </ul>
-      </article>
+          <div class="module-foot">
+            <span>FP8 · TensorRT-LLM · H100</span>
+            <a href="https://github.com/aidyai/ibibio-tts-engine" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <article class="module">
+          <div>
+            <div class="module-bar rose">
+              <span class="module-bar-title"><span class="sq"></span> Voice Agent · Guardrails</span>
+              <span>vLLM · Modal</span>
+            </div>
+            <div class="module-body">
+              <h3>nudge-<em>engine</em></h3>
+              <p>Real-time borrower voice agent where deterministic Python code—never prompts—enforces every safety rule.</p>
+              <ul>
+                <li><strong>40 / 40</strong> rule compliance across 8 adversarial scenarios; full Langfuse tracing.</li>
+                <li><strong>83ms p50 / 92ms p95</strong> TTFT at 185 tok/s via vLLM on Modal ($0.038 / 1k calls at 16x concurrency).</li>
+                <li>Pipecat + Silero VAD + Deepgram + <code>smart-turn-v3</code> + Chatterbox TTS.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="module-foot">
+            <span>Pipecat · vLLM · Langfuse</span>
+            <span class="module-foot-links">
+              <a href="https://github.com/aidyai/nudge-engine" target="_blank" rel="noopener noreferrer">Engine &#8599;</a>
+              <a href="https://github.com/aidyai/Nudge" target="_blank" rel="noopener noreferrer">App &#8599;</a>
+            </span>
+          </div>
+        </article>
+
+        <article class="module">
+          <div>
+            <div class="module-bar sage">
+              <span class="module-bar-title"><span class="sq"></span> Pronunciation ASR</span>
+              <span>Modal · Whisper</span>
+            </div>
+            <div class="module-body">
+              <h3>SAY-IT</h3>
+              <p>Real-time Efik &amp; Ibibio pronunciation checker serving word-level feedback for Etimbuk by USEM AI.</p>
+              <ul>
+                <li>Ingests WebM/MP4/OGG/WAV audio, normalises to 16 kHz mono, and runs TRT-LLM Whisper.</li>
+                <li>Character-by-character scoring returns word accuracy in <strong>&lt;1 second</strong> for up to
+                  <strong>300</strong> concurrent learners.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="module-foot">
+            <span>TRT-LLM Whisper · Modal</span>
+            <a href="https://github.com/aidyai/SAY-IT" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <article class="module">
+          <div>
+            <div class="module-bar peach">
+              <span class="module-bar-title"><span class="sq"></span> Spatial Forecasting</span>
+              <span>AWS SageMaker</span>
+            </div>
+            <div class="module-body">
+              <h3>Lagos Demand <em>Forecasting</em></h3>
+              <p>Predicts delivery order volume per 500m H3 zone one hour ahead to pre-stage riders before surges hit.</p>
+              <ul>
+                <li>Uber H3 resolution-8 spatial grid with 1h, 2h, 3h, 24h, and 7-day same-hour lag features.</li>
+                <li>Log-transformed LightGBM cut prediction error from 6.95 to 2.2 trips/zone/hr (<strong>68% drop</strong>).</li>
+              </ul>
+            </div>
+          </div>
+          <div class="module-foot">
+            <button type="button" class="module-trigger" onclick="openModal('lagos')">Case study &amp; 6 charts &#8594;</button>
+            <a href="https://github.com/aidyai/LDF-ML-AWS" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          </div>
+        </article>
+
+        <article class="module">
+          <div>
+            <div class="module-bar lavender">
+              <span class="module-bar-title"><span class="sq"></span> Transcription Pipeline</span>
+              <span>Jul 2026</span>
+            </div>
+            <div class="module-body">
+              <h3>EchoScript</h3>
+              <p>Automated SageMaker-native transcription platform—raw audio in, accurate timestamped transcript out.</p>
+              <ul>
+                <li>Whisper TRT-LLM with paged KV cache and a threaded 20ms mel-tensor batcher.</li>
+                <li>Terraform IaC + 6-stage GitHub Actions CI/CD; cut time from <strong>45m to 8m/hr</strong> at 6.8% WER
+                  across 850+ hrs.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="module-foot">
+            <span>SageMaker · Terraform · CI/CD</span>
+            <span>Freelance</span>
+          </div>
+        </article>
+
+        <article class="module">
+          <div>
+            <div class="module-bar butter">
+              <span class="module-bar-title"><span class="sq"></span> Vision &amp; Batch OCR</span>
+              <span>Modal · VLMs</span>
+            </div>
+            <div class="module-body">
+              <h3>Serverless VLM &amp; <em>OCR</em></h3>
+              <p>Multi-GPU serverless vision-language endpoints for document understanding and industrial inspection.</p>
+              <ul>
+                <li><code>modallabs-inference</code>: MiniMonkey VLM with dual-resolution tile preprocessing on Modal T4.</li>
+                <li><code>VLM</code> &amp; <code>phi3-vision</code>: MiniCPM-Llama3-V-2.5 int4 OCR for Ibom languages &amp;
+                  fine-tuned Phi-3 Vision inspection.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="module-foot">
+            <span>MiniMonkey · Phi-3 · Modal</span>
+            <span class="module-foot-links">
+              <a href="https://github.com/aidyai/modallabs-inference" target="_blank" rel="noopener noreferrer">OCR &#8599;</a>
+              <a href="https://github.com/aidyai/VLM" target="_blank" rel="noopener noreferrer">VLM &#8599;</a>
+              <a href="https://github.com/aidyai/phi3-vision" target="_blank" rel="noopener noreferrer">Phi-3 &#8599;</a>
+            </span>
+          </div>
+        </article>
+
+      </div>
     </section>
 
-    <hr class="divider">
+    <hr>
 
-    <!-- PROJECTS -->
+    <!-- WHAT I BUILD -->
     <section>
-      <h2>Projects</h2>
+      <h2>What I Build</h2>
 
-      <article class="entry clickable-entry" onclick="openModal('lagos')"
-        onkeydown="if(event.key==='Enter'||event.key===' ')openModal('lagos')" tabindex="0" role="button"
-        aria-label="Open Lagos Demand Forecasting Engine details">
-        <div class="entry-head">
-          <div>
-            <h3>Lagos Demand Forecasting Engine</h3>
-            <span class="org">Spatial ML · AWS SageMaker</span>
-          </div>
-          <span class="dates">2026</span>
-        </div>
-        <p>Predicts food delivery order volume by neighbourhood zone one hour ahead. Translates that prediction into a
-          rider pre-positioning recommendation — telling operations exactly how many riders to stage in each zone before
-          demand spikes.</p>
-        <ul>
-          <li>H3 spatial indexing pipeline converting raw coordinates into uniform 500m delivery zone cells</li>
-          <li>Feature engineering with lag features (1h, 2h, 3h, 24h, 7-day same hour), rolling averages, and
-            time-of-day flags</li>
-          <li>LightGBM regression model with log-transform on the target — reduced prediction error by 68% over the
-            baseline model</li>
-          <li>Full SageMaker pipeline: Processing Job, Training Job, Model Registry, real-time inference endpoint</li>
-        </ul>
-      </article>
+      <table>
+        <thead>
+          <tr>
+            <th>Domain</th>
+            <th>Focus &amp; Tooling</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Inference Engineering</strong></td>
+            <td>TensorRT-LLM, vLLM, SGLang, CTranslate2, paged KV caching, in-flight batching, FP8/INT8/W4A16 quantisation at
+              production p99 scale.</td>
+          </tr>
+          <tr>
+            <td><strong>Speech &amp; Language</strong></td>
+            <td>PyTorch, HuggingFace, LoRA/instruction tuning, Whisper ASR, Orpheus &amp; Chatterbox TTS, NMT (NLLB),
+              Pipecat, WebRTC / VAD.</td>
+          </tr>
+          <tr>
+            <td><strong>Agentic &amp; Safety</strong></td>
+            <td>LangGraph, LangChain, deterministic code-enforced guardrails, schema-constrained routing, Langfuse
+              observability &amp; evals.</td>
+          </tr>
+          <tr>
+            <td><strong>MLOps &amp; Cloud</strong></td>
+            <td>AWS SageMaker (Pipelines, Model Registry, Multi-Model Endpoints, Monitor), Modal Labs, Docker,
+              Terraform, GitHub Actions CI/CD.</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <hr class="divider">
+    <hr>
+
+    <!-- BLOG (Titles & dates only — opens standalone post pages) -->
+    <section id="blog">
+      <h2>Blog</h2>
+
+      <ul class="post-list">
+        <li>
+          <span class="post-date">2026-11-19</span>
+          <a class="post-link" href="posts/voice-agent-guardrails.html">Enforcing deterministic safety rules in
+            production voice agents</a>
+        </li>
+        <li>
+          <span class="post-date">2026-11-18</span>
+          <a class="post-link" href="posts/ibibio-tts-streaming.html">Streaming bilingual TTS in 0.18s with FP8
+            TensorRT-LLM on H100</a>
+        </li>
+        <li>
+          <span class="post-date">2026-08-31</span>
+          <a class="post-link" href="posts/spatial-demand-forecasting.html">Why target log-transforms matter in spatial
+            demand forecasting</a>
+        </li>
+        <li>
+          <span class="post-date">2026-06-02</span>
+          <a class="post-link" href="posts/whisper-tensorrt-llm.html">Cutting Whisper p99 latency from 1,800ms to 320ms
+            with TensorRT-LLM</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
 
     <!-- EDUCATION -->
     <section>
       <h2>Education</h2>
-      <article class="entry">
+
+      <div class="entry">
         <div class="entry-head">
-          <div>
-            <h3>BSc Urban and Regional Planning</h3>
-            <span class="org">University of Uyo, Nigeria · CGPA 4.35 / 5.0</span>
-          </div>
-          <span class="dates">2017 — 2023</span>
+          <h3>BSc Urban and Regional Planning</h3>
+          <span class="entry-dates">2017 — 2023</span>
         </div>
-        <p>Spatial analysis, GIS-based mapping, infrastructure development, and Nigerian land law. Projects included
-          site analysis and master plan preparation for urban growth across Nigerian cities — directly informing how I
-          think about spatial data and zone-level modelling.</p>
-      </article>
+        <p class="entry-org">University of Uyo, Nigeria · CGPA 4.35 / 5.0</p>
+        <p>Spatial analysis, GIS-based mapping, infrastructure development, and Nigerian land law. Projects included site
+          analysis and master plan preparation across Nigerian cities—directly informing how I think about spatial data
+          and zone-level modelling.</p>
+      </div>
     </section>
 
-    <hr class="divider">
+    <hr>
 
     <!-- CONTACT -->
-    <footer class="contact">
-      <h2>Get in touch</h2>
-      <p>Open to full-time ML Engineer roles, remote or hybrid. If you are working on language, speech, logistics AI, or
-        inference engineering, reach out.</p>
-      <nav class="hero-links">
-        <a href="mailto:idaraosusamuel@gmail.com">idaraosusamuel@gmail.com</a>
-        <a href="https://linkedin.com/in/idaraosu" target="_blank">LinkedIn</a>
-        <a href="https://github.com/aidyai" target="_blank">GitHub</a>
-      </nav>
+    <section id="contact">
+      <h2>Get in Touch</h2>
+      <p>Open to full-time Machine Learning Engineer roles worldwide (remote or hybrid). If you are hiring for speech AI,
+        low-latency GPU inference, agentic reliability, or applied ML systems, reach out.</p>
+
+      <p>
+        <a class="tavus-btn" href="mailto:idaraosusamuel@gmail.com">Email me</a>
+        <span class="inline-links">
+          <a href="Idara_Samuel_Osu_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé PDF &#8599;</a>
+          <a href="https://github.com/aidyai" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a href="https://linkedin.com/in/idaraosu" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        </span>
+      </p>
+    </section>
+
+    <footer class="site-footer">
+      <span>Idara Samuel Osu</span>
+      <span><a href="feed.xml">RSS</a> · <a href="sitemap.xml">Sitemap</a></span>
     </footer>
 
-  </div>
+  </main>
 
-  <!-- Lagos Modal -->
+  <!-- Lagos Case Study Window Modal -->
   <div id="modal-lagos" class="modal" role="dialog" aria-modal="true" aria-label="Lagos Demand Forecasting Engine">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal('lagos')" aria-label="Close">&#x2715;</button>
+    <div class="modal-window">
+      <div class="modal-bar">
+        <span>■ Case Study · Lagos Demand Forecasting Engine</span>
+        <button type="button" class="modal-close" onclick="closeModal('lagos')" aria-label="Close">Close [x]</button>
+      </div>
+
       <div class="modal-content">
-        <p class="modal-tag">Spatial ML · AWS SageMaker · 2026</p>
         <h2>Lagos Demand Forecasting Engine</h2>
         <p class="modal-lead">A delivery platform cannot react fast enough to demand spikes. By the time a surge is
           visible in live orders, it is already too late to position riders. This system predicts where orders will come
@@ -226,8 +561,7 @@
         <p>NYC taxi trip data is used as a training proxy. Taxi pickups and food delivery orders are driven by the same
           forces: time of day, day of week, and neighbourhood density. Every pickup coordinate is converted into an H3
           hexagon — a uniform 500m delivery zone cell. The system counts demand per zone per hour, engineers lag and
-          rolling average features, and trains a LightGBM model to predict the next hour's demand per zone. The output
-          tells operations how many riders to pre-stage in each zone.</p>
+          rolling average features, and trains a LightGBM model to predict the next hour’s demand per zone.</p>
 
         <h4>What was built</h4>
         <ul>
@@ -257,47 +591,42 @@
         <div class="visual-block">
           <img src="assets/charts/plot1_hourly_curve.png" alt="Hourly demand curve">
           <p class="visual-caption">Demand collapses to its lowest point around 4am, then climbs steadily and peaks at
-            6pm to 7pm. The lunch and dinner windows are flagged as key delivery periods. The model learns this daily
-            shape as its baseline.</p>
+            6pm to 7pm. The lunch and dinner windows are flagged as key delivery periods.</p>
         </div>
 
         <div class="visual-block">
           <img src="assets/charts/plot2_day_of_week.png" alt="Day of week demand">
           <p class="visual-caption">Saturday is the busiest day of the week. Demand builds from Monday, peaks Thursday
-            and Saturday, then drops Sunday. Rider supply planning should scale through the week, not treat every day
-            equally.</p>
+            and Saturday, then drops Sunday.</p>
         </div>
 
         <div class="visual-block">
           <img src="assets/charts/plot3_distribution.png" alt="Demand distribution">
           <p class="visual-caption">Most zones are quiet most of the time — the median is 3 trips per zone per hour. A
-            small number of hot zones handle over 100 trips per hour. This is exactly why the log-transform matters:
-            without it, the model spends all its learning on quiet zones and ignores the ones that actually drive
-            revenue.</p>
+            small number of hot zones handle over 100 trips per hour, making target log-transformation critical.</p>
         </div>
 
         <div class="visual-block">
           <img src="assets/charts/plot4_heatmap.png" alt="Hour by day demand heatmap">
-          <p class="visual-caption">The darkest cells are Thursday through Saturday evenings from 6pm to 10pm. This
-            interaction between hour and day is the strongest signal in the data. The 7-day same-hour lag feature
-            captures it directly.</p>
+          <p class="visual-caption">The darkest cells are Thursday through Saturday evenings from 6pm to 10pm. The 7-day
+            same-hour lag feature captures this interaction directly.</p>
         </div>
 
         <h4>Feature importance</h4>
         <div class="visual-block">
           <img src="assets/charts/feature_importance.png" alt="Feature importance chart">
-          <p class="visual-caption">The 7-day rolling average and the 1-hour lag dominate. Last week's demand at this
-            exact hour in this exact zone is the single best predictor of this hour's demand. Hour of day is a distant
-            third. The binary flags for lunch, dinner, and weekend contribute almost nothing once the lag features are
-            present.</p>
+          <p class="visual-caption">The 7-day rolling average and the 1-hour lag dominate predictions over standalone
+            time-of-day flags.</p>
         </div>
 
         <h4>Stack</h4>
-        <p>NYC TLC parquet data · H3 spatial indexing · LightGBM · AWS SageMaker Processing Job, Training Job, Model
-          Registry, Endpoint · Python · pandas · geopandas</p>
+        <p class="muted">NYC TLC parquet data · H3 spatial indexing · LightGBM · AWS SageMaker Processing Job, Training
+          Job, Model Registry, Endpoint · Python · pandas · geopandas</p>
 
-        <a href="https://github.com/aidyai/lagos-demand-forecasting" target="_blank" class="modal-link">View on
-          GitHub</a>
+        <p style="margin-top: 1.5rem;">
+          <a class="tavus-btn" href="https://github.com/aidyai/LDF-ML-AWS" target="_blank"
+            rel="noopener noreferrer">View on GitHub &#8599;</a>
+        </p>
       </div>
     </div>
   </div>
