@@ -4,15 +4,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100 — Idara Samuel Osu</title>
+  <title>Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100 | Idara Samuel Osu</title>
   <meta name="description"
     content="How ibibio-tts-engine serves English and Ibibio speech in 0.18s first-chunk latency using Orpheus TTS, LoRA, FP8 TensorRT-LLM, and SNAC.">
   <meta name="keywords"
-    content="ibibio-tts-engine, Orpheus TTS, FP8 TensorRT-LLM, H100, streaming TTS, SNAC, USEM AI, Idara Samuel Osu">
+    content="ibibio-tts-engine, Orpheus TTS, FP8 TensorRT-LLM, H100, streaming TTS, SNAC, Usem.AI, Idara Samuel Osu">
   <meta name="author" content="Idara Samuel Osu">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aidyai.github.io/posts/ibibio-tts-streaming.html">
-  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu | Engineering Blog"
     href="https://aidyai.github.io/feed.xml">
   <meta property="og:title" content="Streaming bilingual TTS in 0.18s with FP8 TensorRT-LLM on H100">
   <meta property="og:description"
@@ -82,14 +82,14 @@
       </header>
 
       <p>Ibibio has more than 10 million speakers and virtually no off-the-shelf speech technology. Building the voice
-        layer for USEM AI (<a href="https://github.com/aidyai/ibibio-tts-engine" target="_blank"
+        layer for Usem.AI (<a href="https://github.com/aidyai/ibibio-tts-engine" target="_blank"
           rel="noopener noreferrer">ibibio-tts-engine</a>) meant training one bilingual English-Ibibio model capable of
-        switching languages mid-sentence—and serving it fast enough for live conversation.</p>
+        switching languages mid-sentence and serving it fast enough for live conversation.</p>
 
       <h3>Training &amp; compilation pipeline</h3>
-      <p>Starting from ~80 hours of aligned English-Ibibio speech, we fine-tuned Orpheus TTS via LoRA, quantised to FP8,
-        and compiled the model into a TensorRT-LLM engine with paged KV cache and chunked context. On the decoding side,
-        SNAC converts audio tokens into 24 kHz 16-bit mono WAV as soon as the first 8 frames arrive.</p>
+      <p>Starting from tens of hours of aligned English-Ibibio speech, we fine-tuned Orpheus TTS via LoRA, quantised
+        to FP8, and compiled the model into a TensorRT-LLM engine with paged KV cache and chunked context. On the
+        decoding side, SNAC converts audio tokens into 24 kHz 16-bit mono WAV as soon as the first 8 frames arrive.</p>
 
       <h3>Benchmarks on NVIDIA H100</h3>
       <ul>

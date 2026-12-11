@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Enforcing deterministic safety rules in production voice agents — Idara Samuel Osu</title>
+  <title>Enforcing deterministic safety rules in production voice agents | Idara Samuel Osu</title>
   <meta name="description"
     content="Lessons from building nudge-engine: code-enforced guardrails, vLLM latency budgets (83ms TTFT), and 40/40 adversarial evals with Langfuse.">
   <meta name="keywords"
@@ -12,7 +12,7 @@
   <meta name="author" content="Idara Samuel Osu">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aidyai.github.io/posts/voice-agent-guardrails.html">
-  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu | Engineering Blog"
     href="https://aidyai.github.io/feed.xml">
   <meta property="og:title" content="Enforcing deterministic safety rules in production voice agents">
   <meta property="og:description"
@@ -81,10 +81,10 @@
         <h2>Enforcing deterministic safety rules in production voice agents</h2>
       </header>
 
-      <p>When building <a href="https://github.com/aidyai/nudge-engine" target="_blank" rel="noopener noreferrer">nudge-engine</a>—a
-        voice agent that phones borrowers days before a loan is due—the hardest engineering constraint was never getting
-        the voice to talk. It was ensuring the system never reveals debt details to the wrong person, never invents a
-        number or date, and stops immediately when asked.</p>
+      <p>When building <a href="https://github.com/aidyai/nudge-engine" target="_blank" rel="noopener noreferrer">nudge-engine</a>,
+        a voice agent that phones borrowers days before a loan is due, the hardest engineering constraint was never
+        getting the voice to talk. It was ensuring the system never reveals debt details to the wrong person, never
+        invents a number or date, and stops immediately when asked.</p>
 
       <h3>Prompts suggest; code enforces</h3>
       <p>Nothing critical relies on the LLM obeying a system prompt:</p>
@@ -92,7 +92,7 @@
         <li>The model only sees tools allowed for the current call state.</li>
         <li>Every tool call passes through a single deterministic dispatcher (<code>run_tool</code>) that validates state
           and permissions before execution.</li>
-        <li>Every spoken reply is checked before synthesis—blocking leaked digits, unverified loan amounts, and dates not
+        <li>Every spoken reply is checked before synthesis, blocking leaked digits, unverified loan amounts, and dates not
           copied verbatim from tool output.</li>
         <li>Stop requests and human-handoff triggers are intercepted in code rather than left to model discretion.</li>
       </ul>

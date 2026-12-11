@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Idara Samuel Osu — Engineering Blog</title>
+    <title>Idara Samuel Osu | Engineering Blog</title>
     <description>Technical notes on speech AI, GPU inference engineering (TensorRT-LLM, vLLM), deterministic voice agents, and spatial ML by Idara Samuel Osu.</description>
     <link>https://aidyai.github.io/</link>
     <atom:link href="https://aidyai.github.io/feed.xml" rel="self" type="application/rss+xml" />
@@ -37,7 +37,7 @@
 
     <item>
       <title>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM</title>
-      <description>Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and a 20ms mel-tensor batcher across USEM AI and EchoScript.</description>
+      <description>Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and a 20ms mel-tensor batcher across Usem.AI and EchoScript.</description>
       <link>https://aidyai.github.io/posts/whisper-tensorrt-llm.html</link>
       <guid isPermaLink="true">https://aidyai.github.io/posts/whisper-tensorrt-llm.html</guid>
       <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>

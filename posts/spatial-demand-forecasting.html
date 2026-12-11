@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Why target log-transforms matter in spatial demand forecasting — Idara Samuel Osu</title>
+  <title>Why target log-transforms matter in spatial demand forecasting | Idara Samuel Osu</title>
   <meta name="description"
     content="Handling heavy-tailed Uber H3 zone demand distributions and temporal lag engineering in LightGBM on AWS SageMaker (68% error reduction).">
   <meta name="keywords"
@@ -12,7 +12,7 @@
   <meta name="author" content="Idara Samuel Osu">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aidyai.github.io/posts/spatial-demand-forecasting.html">
-  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu | Engineering Blog"
     href="https://aidyai.github.io/feed.xml">
   <meta property="og:title" content="Why target log-transforms matter in spatial demand forecasting">
   <meta property="og:description"
@@ -82,8 +82,8 @@
       </header>
 
       <p>Urban delivery demand is heavily right-skewed. Across uniform 500m H3 hexagonal cells, most zones are quiet
-        most of the time—sitting at a median of 3 trips per zone per hour—while a handful of commercial hotspots absorb
-        over 100 trips per hour.</p>
+        most of the time (sitting at a median of 3 trips per zone per hour), while a handful of commercial hotspots
+        absorb over 100 trips per hour.</p>
 
       <h3>Where the baseline failed</h3>
       <p>When training a baseline LightGBM regressor directly on raw trip counts, high-demand zones behaved like
@@ -98,7 +98,7 @@
       </ul>
 
       <p>Together, these changes allowed the model to keep finding signal across boosting rounds and cut test error from
-        6.95 down to roughly 2.2 real trips per zone per hour—a 68% reduction deployed end-to-end on AWS SageMaker.</p>
+        6.95 down to roughly 2.2 real trips per zone per hour (a 68% reduction deployed end-to-end on AWS SageMaker).</p>
 
       <p><a class="back-link" href="../blog.html">&#8592; All blog posts</a></p>
     </article>

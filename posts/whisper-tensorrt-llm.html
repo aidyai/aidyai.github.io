@@ -4,15 +4,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM — Idara Samuel Osu</title>
+  <title>Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM | Idara Samuel Osu</title>
   <meta name="description"
-    content="Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and dynamic batching across USEM AI and EchoScript.">
+    content="Moving Whisper ASR from eager PyTorch to TensorRT-LLM and CTranslate2 with paged KV caching and dynamic batching across Usem.AI and EchoScript.">
   <meta name="keywords"
-    content="Whisper TensorRT-LLM, CTranslate2, ASR inference latency, EchoScript, SAY-IT, USEM AI, Idara Samuel Osu">
+    content="Whisper TensorRT-LLM, CTranslate2, ASR inference latency, EchoScript, SAY-IT, Usem.AI, Idara Samuel Osu">
   <meta name="author" content="Idara Samuel Osu">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://aidyai.github.io/posts/whisper-tensorrt-llm.html">
-  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu — Engineering Blog"
+  <link rel="alternate" type="application/rss+xml" title="Idara Samuel Osu | Engineering Blog"
     href="https://aidyai.github.io/feed.xml">
   <meta property="og:title" content="Cutting Whisper p99 latency from 1,800ms to 320ms with TensorRT-LLM">
   <meta property="og:description"
@@ -86,8 +86,8 @@
         KV-cache management, tail latency balloons quickly under concurrent requests.</p>
 
       <h3>What changed in production</h3>
-      <p>While serving bilingual speech APIs at USEM AI—and later building the SageMaker transcription pipeline for
-        EchoScript—we stopped treating audio models differently from language models and moved the stack onto
+      <p>While serving bilingual speech APIs at Usem.AI, and later building the SageMaker transcription pipeline for
+        EchoScript, we stopped treating audio models differently from language models and moved the stack onto
         TensorRT-LLM and CTranslate2 with quantisation and paged KV caching.</p>
 
       <p>In EchoScript, pairing TensorRT-LLM Whisper with a threaded 20ms mel-tensor batcher and a drain thread that
@@ -95,7 +95,7 @@
 
       <h3>Measured impact</h3>
       <ul>
-        <li>Cut USEM AI p99 inference latency from 1,800ms down to 320ms across 250+ active API users.</li>
+        <li>Cut Usem.AI p99 inference latency from 1,800ms down to 320ms across 432+ active API users.</li>
         <li>Reduced GPU compute cost by 40% without sacrificing transcription accuracy.</li>
         <li>Reduced EchoScript batch processing from 45 minutes to 8 minutes per audio-hour at 6.8% WER across 850+
           audio hours.</li>

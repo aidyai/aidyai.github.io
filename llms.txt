@@ -10,7 +10,7 @@
 - [RSS Feed](https://aidyai.github.io/feed.xml)
 
 ## Experience
-- **Head of Machine Learning, USEM AI (Jan 2024 – Jun 2026)**: Built the first bilingual English-Ibibio AI platform from scratch for 10M+ speakers (80h speech corpus, 205k parallel sentence pairs, Whisper ASR 15.33% WER, Orpheus TTS, NLLB +28 BLEU transfer from Igbo, TensorRT-LLM p99 1,800ms -> 320ms, -40% GPU cost, LangGraph routing for 250+ active users).
+- **Founder and Head of Machine Learning, Usem.AI (Dec 2024 - Jun 2026)**: Built the first bilingual English-Ibibio AI platform from scratch for 432+ users (tens of hours of speech + 1.39M parallel text tokens, Whisper ASR 15.33% WER / 5.73% CER, Orpheus TTS 0.18s first chunk / MOS 2.95/5, NLLB +28 BLEU transfer from Igbo, Gemma 12B ChrF++ 46.36 en to ib / 39.71 ib to en, TensorRT-LLM p99 1,800ms to 320ms, -40% GPU cost, LangGraph Compiler-Composer-NMT routing).
 - **ML Engineer, Demz Analytics / Storri AI (Contract, Jul 2024 – Nov 2024)**: Chained ~30 GPT functions with deterministic JSON-repair validation and MongoDB content storage for unattended production workflows.
 
 ## Open Source & Production Projects
